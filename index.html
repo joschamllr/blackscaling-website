@@ -256,6 +256,7 @@
   .g-axis { display: grid; grid-template-columns: repeat(4, 1fr); text-align: center; margin: 0.3rem 2% 0; }
   .g-axis span { font-size: 0.64rem; letter-spacing: 0.08em; text-transform: uppercase; color: #6f6d67; transition: color 0.4s; }
   .g-axis span.on { color: var(--white); }
+  @media (max-width: 420px) { .g-axis span { font-size: 0.58rem; letter-spacing: 0.03em; } }
   .g-foot { margin-top: 0.45rem; font-size: 0.62rem; color: #5d5b56; text-align: right; }
 
   .steps { display: grid; gap: 1.25rem; padding-bottom: 5rem; }
@@ -466,7 +467,7 @@
           <span class="graph-label">Dein Umsatz</span>
           <span class="graph-state" id="graphState" aria-live="polite">Start</span>
         </div>
-        <svg viewBox="0 0 400 240" role="img" aria-label="Schematischer Graph: Der Umsatz steigt über die vier Schritte Analyse, Strategie, Anzeigen und Launch.">
+        <svg viewBox="0 0 400 240" role="img" aria-label="Schematischer Graph: Der Umsatz steigt über die vier Schritte Bestandsanalyse, Strategie, Umsetzung und Überwachung.">
           <defs>
             <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
               <stop offset="0" stop-color="#16a34a"/><stop offset="0.6" stop-color="#4ade80"/><stop offset="1" stop-color="#bbf7d0"/>
@@ -498,7 +499,7 @@
 
           <circle class="g-head" id="growthHead" cx="8" cy="203" r="5.5"/>
         </svg>
-        <div class="g-axis" aria-hidden="true"><span>Analyse</span><span>Strategie</span><span>Anzeigen</span><span>Launch</span></div>
+        <div class="g-axis" aria-hidden="true"><span>Analyse</span><span>Strategie</span><span>Umsetzung</span><span>Überwachung</span></div>
         <p class="g-foot">Schematische Darstellung</p>
       </div>
     </div>
@@ -508,9 +509,9 @@
         <div class="step-icon">
           <svg viewBox="0 0 30 30"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="14" y="3" width="8" height="8" rx="2"/><rect x="3" y="14" width="8" height="8" rx="2"/><circle cx="19" cy="19" r="5"/><path d="M23 23l4 4"/></svg>
         </div>
-        <p class="step-num">01<b>Analyse</b></p>
-        <h3>Wir analysieren dein Produkt und dein Portfolio.</h3>
-        <p>Was verkauft sich, an wen, und mit welcher Marge? Daraus ergibt sich, welche Produkte wir überhaupt bewerben.</p>
+        <p class="step-num">01<b>Bestandsanalyse</b></p>
+        <h3>Wir schauen uns an, wo du gerade stehst.</h3>
+        <p>Was läuft schon gut, wo hakt es, und ist die Basis solide aufgebaut? Erst dann wissen wir, wo wir ansetzen.</p>
       </article>
 
       <article class="step glass" data-name="Strategie">
@@ -518,26 +519,26 @@
           <svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="11"/><circle cx="15" cy="15" r="6"/><circle cx="15" cy="15" r="1.5"/><path d="M15 15l9-9"/><path d="M21 6h3v3"/></svg>
         </div>
         <p class="step-num">02<b>Strategie</b></p>
-        <h3>Wir setzen eine Strategie auf.</h3>
-        <p>Zielgruppe, Angebot, Budget und Kampagnenstruktur&nbsp;— ein klarer Plan, bevor der erste Euro fließt.</p>
+        <h3>Wir entwickeln einen klaren Plan.</h3>
+        <p>Was funktioniert, behalten wir bei. Schwächen bauen wir gezielt ab&nbsp;— und ergänzen, was dein Geschäft zusätzlich nach vorne bringt.</p>
       </article>
 
-      <article class="step glass" data-name="Anzeigen">
+      <article class="step glass" data-name="Umsetzung">
         <div class="step-icon">
           <svg viewBox="0 0 30 30"><rect x="4" y="3" width="22" height="24" rx="4"/><path d="M4 17l6-6 5 5 4-3 7 6"/><path d="M8 22h8"/><rect x="19" y="20.5" width="4" height="3" rx="1.2"/></svg>
         </div>
-        <p class="step-num">03<b>Anzeigen</b></p>
-        <h3>Wir erstellen passende Anzeigen.</h3>
-        <p>Creatives und Texte, die zu deiner Marke passen und auf Verkäufe ausgelegt sind&nbsp;— nicht auf Likes.</p>
+        <p class="step-num">03<b>Umsetzung</b></p>
+        <h3>Der Plan steht&nbsp;— jetzt legen wir los.</h3>
+        <p>Anzeigen gehen live, Budgets werden sinnvoll verteilt und die ersten Tests starten.</p>
       </article>
 
-      <article class="step glass" data-name="Launch">
+      <article class="step glass" data-name="Überwachung">
         <div class="step-icon">
           <svg viewBox="0 0 30 30"><path d="M5 26v-6"/><path d="M11 26v-10"/><path d="M17 26v-14"/><path d="M23 26V8"/><path d="M4 14l8-6 5 3 9-8"/><path d="M21 3h5v5"/></svg>
         </div>
-        <p class="step-num">04<b>Launch</b></p>
-        <h3>Wir gehen online und boosten deinen Umsatz.</h3>
-        <p>Die Anzeigen laufen, ich behalte die Zahlen im Blick und optimiere laufend weiter.</p>
+        <p class="step-num">04<b>Überwachung</b></p>
+        <h3>Wir behalten die Zahlen im Blick.</h3>
+        <p>Wie entwickeln sich die Ergebnisse? Wo müssen wir nachschärfen, und welchen Umsatzhahn können wir weiter aufdrehen?</p>
       </article>
     </div>
   </div>
